@@ -27,7 +27,7 @@ payload:
   - 'DOMAIN-SUFFIX,ampproject.net'
   - 'DOMAIN-SUFFIX,ampproject.org'
   - 'DOMAIN-SUFFIX,android.com'
-  - 'DOMAIN-SUFFIX,androidify.com'payload:
+  - 'DOMAIN-SUFFIX,androidify.com'
   - 'DOMAIN-SUFFIX,androidtv.com'
   - 'DOMAIN-SUFFIX,angulardart.org'
   - 'DOMAIN-SUFFIX,api.ai'

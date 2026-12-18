@@ -1,0 +1,92 @@
+# Mihomo base. LAN/TUN settings retain the original deployment intent.
+# Controller is loopback-only; configure a private secret locally if needed.
+port: 7890
+socks-port: 7891
+redir-port: 7892
+mixed-port: 7893
+allow-lan: true
+log-level: info
+mode: rule
+ipv6: true
+# rule: rule-based packet routing
+# global: all packets will be forwarded to a single endpoint
+# direct: directly forward the packets to the Internet
+bind-address: "0.0.0.0"
+external-controller: '127.0.0.1:9090'
+# external-ui: "./dashboard" # Optional local dashboard
+tun:
+  auto-detect-interface: true
+  auto-route: true
+  device: Mihomo
+  dns-hijack:
+    - any:53
+  mtu: 1420
+  stack: system
+  strict-route: true
+  enable: true
+dns:
+  fake-ip-filter:
+    - "*.myqnapcloud.com"
+    - "*.hit.edu.cn"
+  enable: true
+  ipv6: true
+  listen: 0.0.0.0:53
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fallback: &fallback_servers
+    - https://dns10.quad9.net/dns-query
+    - https://dns.twnic.tw/dns-query
+    - https://dns.quad9.net/dns-query
+    - https://doh.opendns.com/dns-query
+    - https://doh.dns.sb/dns-query
+    - https://doh.powerdns.org
+    - https://doh-jp.blahdns.com/dns-query
+    - https://public.dns.iij.jp/dns-query
+  nameserver-policy:
+    "geosite:gfw": *fallback_servers
+    '*.google.com': 'https://1.0.0.1/dns-query'
+    '*.chatgpt.com': 'https://1.0.0.1/dns-query'
+    '*.youtube.com': 'https://1.0.0.1/dns-query'
+    '*.hit.edu.cn': '192.168.8.1'
+  default-nameserver:
+    - 114.114.114.114
+    - 114.114.115.115
+    - 223.5.5.5
+    - 223.6.6.6
+    - 119.29.29.29
+    - 112.100.100.100
+    - 112.100.101.101
+    - 240e:41:4200::1
+    - 240e:41:4100::1
+  nameserver:
+    - https://1.0.0.1/dns-query
+    - https://8.8.4.4/dns-query
+    - https://dns.alidns.com/dns-query
+    - https://sm2.doh.pub/dns-query
+    - https://doh.360.cn/dns-query
+  direct-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://sm2.doh.pub/dns-query
+    - https://doh.360.cn/dns-query
+    - https://doh-pure.onedns.net/dns-query
+  proxy-server-nameserver:
+    - https://1.0.0.1/dns-query
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.adguard.com/dns-query
+    - https://dns.alidns.com/dns-query
+    - https://dns.google/dns-query
+    - https://doh-pure.onedns.net/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+      - 192.168.0.0/16
+      - 172.16.0.0/12
+      - 10.0.0.0/8
+      - 127.0.0.0/8
+    domain:
+      - '*.apple.com'
+      - '*.apple.com.cn'
+      - "*.hit.edu.cn"
+      - "*.bilibili.com"

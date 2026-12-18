@@ -1,1 +1,3 @@
+# Legacy converter-only input. Active profiles now use an inline catch-all.
+# Do not import this file as a Surge RULE-SET or Mihomo provider.
 MATCH

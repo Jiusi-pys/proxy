@@ -1,0 +1,738 @@
+{
+  "mihomo/ad/ad": {
+    "source": "rules/ad/ad.yaml",
+    "sha256": "74eec7e51fe7e5121451b0532e4789ea069f8abb52bd9a587a1c5d6338366535",
+    "output": "rules/generated/mihomo/ad/ad.list",
+    "count": 107594,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/ad/ad": {
+    "source": "rules/ad/ad.yaml",
+    "sha256": "74eec7e51fe7e5121451b0532e4789ea069f8abb52bd9a587a1c5d6338366535",
+    "output": "rules/ad/ad.yaml",
+    "count": 107594,
+    "excluded": [],
+    "format": "domain-set"
+  },
+  "surge-ios/ad/ad": {
+    "source": "rules/ad/ad.yaml",
+    "sha256": "74eec7e51fe7e5121451b0532e4789ea069f8abb52bd9a587a1c5d6338366535",
+    "output": "rules/ad/ad.yaml",
+    "count": 107594,
+    "excluded": [],
+    "format": "domain-set"
+  },
+  "mihomo/ad/ad2": {
+    "source": "rules/ad/ad2.yaml",
+    "sha256": "b9947b8bc824a86a74f371ad5c7b43d0d85d538f29b2e8ba84ae02de6c264ae7",
+    "output": "rules/generated/mihomo/ad/ad2.list",
+    "count": 126,
+    "excluded": [
+      {
+        "rule": "AND,((USER-AGENT,bili*),(NOT,((OR,((DOMAIN-SUFFIX,bilibili.com),(DOMAIN-SUFFIX,hdslb.com),(DOMAIN-SUFFIX,wo.cn),(DOMAIN-SUFFIX,biligame.com),(DOMAIN-SUFFIX,bilivideo.com),(DOMAIN-SUFFIX,bilivideo.cn),(DOMAIN-SUFFIX,biliapi.com),(DOMAIN-SUFFIX,biliapi.net),(DOMAIN-SUFFIX,biliintl.com),(DOMAIN-SUFFIX,bstarstatic.com),(DOMAIN-SUFFIX,akamaized.net))))))",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "URL-REGEX,/\\d+/resolve",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "URL-REGEX,/\\d+/sign_d",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "surge/ad/ad2": {
+    "source": "rules/ad/ad2.yaml",
+    "sha256": "b9947b8bc824a86a74f371ad5c7b43d0d85d538f29b2e8ba84ae02de6c264ae7",
+    "output": "rules/generated/surge/ad/ad2.list",
+    "count": 129,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/ad/ad2": {
+    "source": "rules/ad/ad2.yaml",
+    "sha256": "b9947b8bc824a86a74f371ad5c7b43d0d85d538f29b2e8ba84ae02de6c264ae7",
+    "output": "rules/generated/surge-ios/ad/ad2.list",
+    "count": 129,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/china/bilibili": {
+    "source": "rules/china/bilibili.yaml",
+    "sha256": "e46a86e3ed1f9047afc7748efa3cc251cf0ba4d71f16e0ef594bada2c410b79a",
+    "output": "rules/generated/mihomo/china/bilibili.list",
+    "count": 37,
+    "excluded": [
+      {
+        "rule": "USER-AGENT,Bilibili*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "USER-AGENT,bili*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "USER-AGENT,bili-inter*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "surge/china/bilibili": {
+    "source": "rules/china/bilibili.yaml",
+    "sha256": "e46a86e3ed1f9047afc7748efa3cc251cf0ba4d71f16e0ef594bada2c410b79a",
+    "output": "rules/generated/surge/china/bilibili.list",
+    "count": 40,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/china/bilibili": {
+    "source": "rules/china/bilibili.yaml",
+    "sha256": "e46a86e3ed1f9047afc7748efa3cc251cf0ba4d71f16e0ef594bada2c410b79a",
+    "output": "rules/generated/surge-ios/china/bilibili.list",
+    "count": 40,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/china/bilibili_pcdn": {
+    "source": "rules/china/bilibili_pcdn.list",
+    "sha256": "209fa1a92dd29c9dbbf528e4ee0813f9c0c19d835b62b371d21e89f7b0dba192",
+    "output": "rules/generated/mihomo/china/bilibili_pcdn.list",
+    "count": 78,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/china/bilibili_pcdn": {
+    "source": "rules/china/bilibili_pcdn.list",
+    "sha256": "209fa1a92dd29c9dbbf528e4ee0813f9c0c19d835b62b371d21e89f7b0dba192",
+    "output": "rules/generated/surge/china/bilibili_pcdn.list",
+    "count": 78,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/china/bilibili_pcdn": {
+    "source": "rules/china/bilibili_pcdn.list",
+    "sha256": "209fa1a92dd29c9dbbf528e4ee0813f9c0c19d835b62b371d21e89f7b0dba192",
+    "output": "rules/generated/surge-ios/china/bilibili_pcdn.list",
+    "count": 78,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/china/direct": {
+    "source": "rules/china/direct.yaml",
+    "sha256": "4c68178e01395e7a48b4d4fa8abea61430e66176709b9ec483db104dc69742f9",
+    "output": "rules/generated/mihomo/china/direct.list",
+    "count": 13,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/china/direct": {
+    "source": "rules/china/direct.yaml",
+    "sha256": "4c68178e01395e7a48b4d4fa8abea61430e66176709b9ec483db104dc69742f9",
+    "output": "rules/generated/surge/china/direct.list",
+    "count": 13,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/china/direct": {
+    "source": "rules/china/direct.yaml",
+    "sha256": "4c68178e01395e7a48b4d4fa8abea61430e66176709b9ec483db104dc69742f9",
+    "output": "rules/generated/surge-ios/china/direct.list",
+    "count": 2,
+    "excluded": [
+      {
+        "rule": "PROCESS-NAME,aria2c",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,fdm",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,Folx",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,NetTransport",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,Thunder",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,Transmission",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,uTorrent",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,WebTorrent",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,WebTorrent Helper",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,DownloadService",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,Weiyun",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "mihomo/china/exam_prep": {
+    "source": "rules/china/exam_prep.list",
+    "sha256": "99a99c10d2acec23b0a78273cfa16ae140de9417802c9eaa61332f2d0402de19",
+    "output": "rules/generated/mihomo/china/exam_prep.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/china/exam_prep": {
+    "source": "rules/china/exam_prep.list",
+    "sha256": "99a99c10d2acec23b0a78273cfa16ae140de9417802c9eaa61332f2d0402de19",
+    "output": "rules/generated/surge/china/exam_prep.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/china/exam_prep": {
+    "source": "rules/china/exam_prep.list",
+    "sha256": "99a99c10d2acec23b0a78273cfa16ae140de9417802c9eaa61332f2d0402de19",
+    "output": "rules/generated/surge-ios/china/exam_prep.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/china/wechat": {
+    "source": "rules/china/wechat.yaml",
+    "sha256": "2f44907eff0d0a3919a00da3a5ed492736d63a7eed238255c10106c999cba69f",
+    "output": "rules/generated/mihomo/china/wechat.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/china/wechat": {
+    "source": "rules/china/wechat.yaml",
+    "sha256": "2f44907eff0d0a3919a00da3a5ed492736d63a7eed238255c10106c999cba69f",
+    "output": "rules/generated/surge/china/wechat.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/china/wechat": {
+    "source": "rules/china/wechat.yaml",
+    "sha256": "2f44907eff0d0a3919a00da3a5ed492736d63a7eed238255c10106c999cba69f",
+    "output": "rules/generated/surge-ios/china/wechat.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/games/nintendo": {
+    "source": "rules/games/nintendo.yaml",
+    "sha256": "4b21c2a7cc4a98925c0b57827f87a20c9b1997b241f15cca0d74b6f80b3f6238",
+    "output": "rules/generated/mihomo/games/nintendo.list",
+    "count": 15,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/games/nintendo": {
+    "source": "rules/games/nintendo.yaml",
+    "sha256": "4b21c2a7cc4a98925c0b57827f87a20c9b1997b241f15cca0d74b6f80b3f6238",
+    "output": "rules/generated/surge/games/nintendo.list",
+    "count": 15,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/games/nintendo": {
+    "source": "rules/games/nintendo.yaml",
+    "sha256": "4b21c2a7cc4a98925c0b57827f87a20c9b1997b241f15cca0d74b6f80b3f6238",
+    "output": "rules/generated/surge-ios/games/nintendo.list",
+    "count": 15,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/games/sony": {
+    "source": "rules/games/sony.yaml",
+    "sha256": "d7d0acd6a105c8af7ccbc010b5a6b5cb261dd41d83fa67ddd75d97ada1b03af0",
+    "output": "rules/generated/mihomo/games/sony.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/games/sony": {
+    "source": "rules/games/sony.yaml",
+    "sha256": "d7d0acd6a105c8af7ccbc010b5a6b5cb261dd41d83fa67ddd75d97ada1b03af0",
+    "output": "rules/generated/surge/games/sony.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/games/sony": {
+    "source": "rules/games/sony.yaml",
+    "sha256": "d7d0acd6a105c8af7ccbc010b5a6b5cb261dd41d83fa67ddd75d97ada1b03af0",
+    "output": "rules/generated/surge-ios/games/sony.list",
+    "count": 5,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/games/steam": {
+    "source": "rules/games/steam.yaml",
+    "sha256": "538a6c6e7d70b62248e54e251a4c99ba74041230dfd21f508984d6e48fe23101",
+    "output": "rules/generated/mihomo/games/steam.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/games/steam": {
+    "source": "rules/games/steam.yaml",
+    "sha256": "538a6c6e7d70b62248e54e251a4c99ba74041230dfd21f508984d6e48fe23101",
+    "output": "rules/generated/surge/games/steam.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/games/steam": {
+    "source": "rules/games/steam.yaml",
+    "sha256": "538a6c6e7d70b62248e54e251a4c99ba74041230dfd21f508984d6e48fe23101",
+    "output": "rules/generated/surge-ios/games/steam.list",
+    "count": 18,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/games/valorant": {
+    "source": "rules/games/valorant.yaml",
+    "sha256": "c294f86ef3b182f95cab4df8d31c6355f331206e103b68a7927ca82510db44ac",
+    "output": "rules/generated/mihomo/games/valorant.list",
+    "count": 578,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/games/valorant": {
+    "source": "rules/games/valorant.yaml",
+    "sha256": "c294f86ef3b182f95cab4df8d31c6355f331206e103b68a7927ca82510db44ac",
+    "output": "rules/generated/surge/games/valorant.list",
+    "count": 578,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/games/valorant": {
+    "source": "rules/games/valorant.yaml",
+    "sha256": "c294f86ef3b182f95cab4df8d31c6355f331206e103b68a7927ca82510db44ac",
+    "output": "rules/generated/surge-ios/games/valorant.list",
+    "count": 578,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/games/xbox": {
+    "source": "rules/games/xbox.conf",
+    "sha256": "152f596e2bedc775a1b0615f24b6efe557e333f3fc07821567f912a4aa5d213c",
+    "output": "rules/generated/mihomo/games/xbox.list",
+    "count": 8,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/games/xbox": {
+    "source": "rules/games/xbox.conf",
+    "sha256": "152f596e2bedc775a1b0615f24b6efe557e333f3fc07821567f912a4aa5d213c",
+    "output": "rules/generated/surge/games/xbox.list",
+    "count": 8,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/games/xbox": {
+    "source": "rules/games/xbox.conf",
+    "sha256": "152f596e2bedc775a1b0615f24b6efe557e333f3fc07821567f912a4aa5d213c",
+    "output": "rules/generated/surge-ios/games/xbox.list",
+    "count": 8,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/global/github": {
+    "source": "rules/global/github.yaml",
+    "sha256": "a318189b579aa5bbd689f55dd91c329398ea73b070700fcc518ba4b38f047286",
+    "output": "rules/generated/mihomo/global/github.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/global/github": {
+    "source": "rules/global/github.yaml",
+    "sha256": "a318189b579aa5bbd689f55dd91c329398ea73b070700fcc518ba4b38f047286",
+    "output": "rules/generated/surge/global/github.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/global/github": {
+    "source": "rules/global/github.yaml",
+    "sha256": "a318189b579aa5bbd689f55dd91c329398ea73b070700fcc518ba4b38f047286",
+    "output": "rules/generated/surge-ios/global/github.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/global/tiktok": {
+    "source": "rules/global/tiktok.yaml",
+    "sha256": "565db36e9654e0f65e7b8f872b147acb2a3410ac0914284b28100a8866aa7273",
+    "output": "rules/generated/mihomo/global/tiktok.list",
+    "count": 14,
+    "excluded": [
+      {
+        "rule": "USER-AGENT,TikTok*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "surge/global/tiktok": {
+    "source": "rules/global/tiktok.yaml",
+    "sha256": "565db36e9654e0f65e7b8f872b147acb2a3410ac0914284b28100a8866aa7273",
+    "output": "rules/generated/surge/global/tiktok.list",
+    "count": 15,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/global/tiktok": {
+    "source": "rules/global/tiktok.yaml",
+    "sha256": "565db36e9654e0f65e7b8f872b147acb2a3410ac0914284b28100a8866aa7273",
+    "output": "rules/generated/surge-ios/global/tiktok.list",
+    "count": 15,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/global/twitch": {
+    "source": "rules/global/twitch.yaml",
+    "sha256": "2e4f45909dfb2b45932eaa8b55bdd2444dc4d0ff3046ad2552964ca2e8cf7a76",
+    "output": "rules/generated/mihomo/global/twitch.list",
+    "count": 7,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/global/twitch": {
+    "source": "rules/global/twitch.yaml",
+    "sha256": "2e4f45909dfb2b45932eaa8b55bdd2444dc4d0ff3046ad2552964ca2e8cf7a76",
+    "output": "rules/generated/surge/global/twitch.list",
+    "count": 7,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/global/twitch": {
+    "source": "rules/global/twitch.yaml",
+    "sha256": "2e4f45909dfb2b45932eaa8b55bdd2444dc4d0ff3046ad2552964ca2e8cf7a76",
+    "output": "rules/generated/surge-ios/global/twitch.list",
+    "count": 7,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/global/youtube": {
+    "source": "rules/global/youtube.yaml",
+    "sha256": "dd95fa104d2b79967e904dbba9e0391ae6b5d9afa280d46c49b30c74dd7e2295",
+    "output": "rules/generated/mihomo/global/youtube.list",
+    "count": 11,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/global/youtube": {
+    "source": "rules/global/youtube.yaml",
+    "sha256": "dd95fa104d2b79967e904dbba9e0391ae6b5d9afa280d46c49b30c74dd7e2295",
+    "output": "rules/generated/surge/global/youtube.list",
+    "count": 11,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/global/youtube": {
+    "source": "rules/global/youtube.yaml",
+    "sha256": "dd95fa104d2b79967e904dbba9e0391ae6b5d9afa280d46c49b30c74dd7e2295",
+    "output": "rules/generated/surge-ios/global/youtube.list",
+    "count": 11,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/scholar/ai": {
+    "source": "rules/scholar/ai.yaml",
+    "sha256": "16ca1f1eae2ad58401695af42bcdf2354a7dffff28f93ea4aab1a188bc424fa1",
+    "output": "rules/generated/mihomo/scholar/ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/scholar/ai": {
+    "source": "rules/scholar/ai.yaml",
+    "sha256": "16ca1f1eae2ad58401695af42bcdf2354a7dffff28f93ea4aab1a188bc424fa1",
+    "output": "rules/generated/surge/scholar/ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/scholar/ai": {
+    "source": "rules/scholar/ai.yaml",
+    "sha256": "16ca1f1eae2ad58401695af42bcdf2354a7dffff28f93ea4aab1a188bc424fa1",
+    "output": "rules/generated/surge-ios/scholar/ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/scholar/ai_apple": {
+    "source": "rules/scholar/ai_apple.yaml",
+    "sha256": "438f805a05acf80f24e81b4a055bed4644c51eb78a8461b2f4e06834790d58ad",
+    "output": "rules/generated/mihomo/scholar/ai_apple.list",
+    "count": 71,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/scholar/ai_apple": {
+    "source": "rules/scholar/ai_apple.yaml",
+    "sha256": "438f805a05acf80f24e81b4a055bed4644c51eb78a8461b2f4e06834790d58ad",
+    "output": "rules/generated/surge/scholar/ai_apple.list",
+    "count": 71,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/scholar/ai_apple": {
+    "source": "rules/scholar/ai_apple.yaml",
+    "sha256": "438f805a05acf80f24e81b4a055bed4644c51eb78a8461b2f4e06834790d58ad",
+    "output": "rules/generated/surge-ios/scholar/ai_apple.list",
+    "count": 71,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/scholar/google": {
+    "source": "rules/scholar/google.yaml",
+    "sha256": "d3189b20763f08f04b12506330525e764b22b58e9fabfaeef6e52772e2c1d9a4",
+    "output": "rules/generated/mihomo/scholar/google.list",
+    "count": 720,
+    "excluded": [
+      {
+        "rule": "USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "USER-AGENT,*com.google.Drive*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      },
+      {
+        "rule": "USER-AGENT,Goolge.Drive*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "surge/scholar/google": {
+    "source": "rules/scholar/google.yaml",
+    "sha256": "d3189b20763f08f04b12506330525e764b22b58e9fabfaeef6e52772e2c1d9a4",
+    "output": "rules/generated/surge/scholar/google.list",
+    "count": 723,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/scholar/google": {
+    "source": "rules/scholar/google.yaml",
+    "sha256": "d3189b20763f08f04b12506330525e764b22b58e9fabfaeef6e52772e2c1d9a4",
+    "output": "rules/generated/surge-ios/scholar/google.list",
+    "count": 723,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/scholar/surge_ai": {
+    "source": "rules/scholar/surge_ai.yaml",
+    "sha256": "b6c04b45a92ee0032c7a568f649c60cdee31ac8ac2feb79727d61ca738736eab",
+    "output": "rules/generated/mihomo/scholar/surge_ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/scholar/surge_ai": {
+    "source": "rules/scholar/surge_ai.yaml",
+    "sha256": "b6c04b45a92ee0032c7a568f649c60cdee31ac8ac2feb79727d61ca738736eab",
+    "output": "rules/generated/surge/scholar/surge_ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/scholar/surge_ai": {
+    "source": "rules/scholar/surge_ai.yaml",
+    "sha256": "b6c04b45a92ee0032c7a568f649c60cdee31ac8ac2feb79727d61ca738736eab",
+    "output": "rules/generated/surge-ios/scholar/surge_ai.list",
+    "count": 53,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/social/discord": {
+    "source": "rules/social/discord.yaml",
+    "sha256": "79f1615650ae139f2f9774daf632df95008cb3bbdca6c4fb11bdb7ed7f212e2a",
+    "output": "rules/generated/mihomo/social/discord.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/social/discord": {
+    "source": "rules/social/discord.yaml",
+    "sha256": "79f1615650ae139f2f9774daf632df95008cb3bbdca6c4fb11bdb7ed7f212e2a",
+    "output": "rules/generated/surge/social/discord.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/social/discord": {
+    "source": "rules/social/discord.yaml",
+    "sha256": "79f1615650ae139f2f9774daf632df95008cb3bbdca6c4fb11bdb7ed7f212e2a",
+    "output": "rules/generated/surge-ios/social/discord.list",
+    "count": 6,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/social/telegram": {
+    "source": "rules/social/telegram.yaml",
+    "sha256": "126c690edaf5df7ebdda7200a66e3b94664a4b9620f192a677a8fc322d00a34b",
+    "output": "rules/generated/mihomo/social/telegram.list",
+    "count": 42,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/social/telegram": {
+    "source": "rules/social/telegram.yaml",
+    "sha256": "126c690edaf5df7ebdda7200a66e3b94664a4b9620f192a677a8fc322d00a34b",
+    "output": "rules/generated/surge/social/telegram.list",
+    "count": 42,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/social/telegram": {
+    "source": "rules/social/telegram.yaml",
+    "sha256": "126c690edaf5df7ebdda7200a66e3b94664a4b9620f192a677a8fc322d00a34b",
+    "output": "rules/generated/surge-ios/social/telegram.list",
+    "count": 39,
+    "excluded": [
+      {
+        "rule": "PROCESS-NAME,nekox.messenger",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,org.telegram.messenger",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      },
+      {
+        "rule": "PROCESS-NAME,telegram-desktop",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "mihomo/social/whatsapp": {
+    "source": "rules/social/whatsapp.yaml",
+    "sha256": "dc7dcb400e6ff0a52d6172ddc9d5f5e0132c423f3651995f50368faf117505e7",
+    "output": "rules/generated/mihomo/social/whatsapp.list",
+    "count": 17,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/social/whatsapp": {
+    "source": "rules/social/whatsapp.yaml",
+    "sha256": "dc7dcb400e6ff0a52d6172ddc9d5f5e0132c423f3651995f50368faf117505e7",
+    "output": "rules/generated/surge/social/whatsapp.list",
+    "count": 17,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/social/whatsapp": {
+    "source": "rules/social/whatsapp.yaml",
+    "sha256": "dc7dcb400e6ff0a52d6172ddc9d5f5e0132c423f3651995f50368faf117505e7",
+    "output": "rules/generated/surge-ios/social/whatsapp.list",
+    "count": 17,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/stream/disney": {
+    "source": "rules/stream/disney.yaml",
+    "sha256": "74b38563bb7385cb486b610cbecf9c7c5bb9f05a9e6b1bd20c2347322639bd46",
+    "output": "rules/generated/mihomo/stream/disney.list",
+    "count": 173,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/stream/disney": {
+    "source": "rules/stream/disney.yaml",
+    "sha256": "74b38563bb7385cb486b610cbecf9c7c5bb9f05a9e6b1bd20c2347322639bd46",
+    "output": "rules/generated/surge/stream/disney.list",
+    "count": 173,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/stream/disney": {
+    "source": "rules/stream/disney.yaml",
+    "sha256": "74b38563bb7385cb486b610cbecf9c7c5bb9f05a9e6b1bd20c2347322639bd46",
+    "output": "rules/generated/surge-ios/stream/disney.list",
+    "count": 173,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "mihomo/stream/hbomax": {
+    "source": "rules/stream/hbomax.yaml",
+    "sha256": "f3d9e08ee72972ff796d1c052159f1648c7c367e4cf30b5ac97609dc094f6b6b",
+    "output": "rules/generated/mihomo/stream/hbomax.list",
+    "count": 19,
+    "excluded": [
+      {
+        "rule": "USER-AGENT,HBOMAX*",
+        "reason": "HTTP matching is unavailable in Mihomo routing; retained in Surge"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "surge/stream/hbomax": {
+    "source": "rules/stream/hbomax.yaml",
+    "sha256": "f3d9e08ee72972ff796d1c052159f1648c7c367e4cf30b5ac97609dc094f6b6b",
+    "output": "rules/generated/surge/stream/hbomax.list",
+    "count": 20,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/stream/hbomax": {
+    "source": "rules/stream/hbomax.yaml",
+    "sha256": "f3d9e08ee72972ff796d1c052159f1648c7c367e4cf30b5ac97609dc094f6b6b",
+    "output": "rules/generated/surge-ios/stream/hbomax.list",
+    "count": 19,
+    "excluded": [
+      {
+        "rule": "PROCESS-NAME,com.hbo.hbonow",
+        "reason": "Process matching is unavailable on Surge iOS; retained on Mac/Mihomo"
+      }
+    ],
+    "format": "classical-text"
+  },
+  "mihomo/stream/netflix": {
+    "source": "rules/stream/netflix.yaml",
+    "sha256": "8b58140feed1488a0977f5a7ec6e901a29073690d16426f6be429a7b7193691c",
+    "output": "rules/generated/mihomo/stream/netflix.list",
+    "count": 87,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge/stream/netflix": {
+    "source": "rules/stream/netflix.yaml",
+    "sha256": "8b58140feed1488a0977f5a7ec6e901a29073690d16426f6be429a7b7193691c",
+    "output": "rules/generated/surge/stream/netflix.list",
+    "count": 87,
+    "excluded": [],
+    "format": "classical-text"
+  },
+  "surge-ios/stream/netflix": {
+    "source": "rules/stream/netflix.yaml",
+    "sha256": "8b58140feed1488a0977f5a7ec6e901a29073690d16426f6be429a7b7193691c",
+    "output": "rules/generated/surge-ios/stream/netflix.list",
+    "count": 87,
+    "excluded": [],
+    "format": "classical-text"
+  }
+}

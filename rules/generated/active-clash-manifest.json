@@ -1,0 +1,1214 @@
+{
+  "source": "surge/services/macbook/rules.conf",
+  "routes": [
+    {
+      "source": "surge/services/macbook/dns-overseas.list",
+      "sha256": "e6ae3a0d652dc9101176d749cfcb5e07ed1c6ead393b611ab78a27585fd391cd",
+      "policy": "US",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_dns_overseas",
+      "output": "rules/generated/mihomo/active/active_dns_overseas.list",
+      "route": "RULE-SET,active_dns_overseas,US"
+    },
+    {
+      "source": "surge/services/macbook/dns-overseas-part02.list",
+      "sha256": "add3ca72706e40c33ab99fcf2f70ca11afe2c2aa344c524a528f500560f699b5",
+      "policy": "SOCIAL",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "provider": "active_dns_overseas_part02",
+      "output": "rules/generated/mihomo/active/active_dns_overseas_part02.list",
+      "route": "RULE-SET,active_dns_overseas_part02,SOCIAL"
+    },
+    {
+      "source": "surge/services/macbook/dns-domestic.list",
+      "sha256": "27ae3e9a1afe17188bfafbb6c8f959c97e9682fbd40d9e99fbeb49d156051bbc",
+      "policy": "DIRECT",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "provider": "active_dns_domestic",
+      "output": "rules/generated/mihomo/active/active_dns_domestic.list",
+      "route": "RULE-SET,active_dns_domestic,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/dns-domestic-part02.list",
+      "sha256": "a095c49dc4f06f17e2cd31858df981bbefbcef6fc52562604c624c59ae92aea9",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_dns_domestic_part02",
+      "output": "rules/generated/mihomo/active/active_dns_domestic_part02.list",
+      "route": "RULE-SET,active_dns_domestic_part02,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/dns-overseas-part03.list",
+      "sha256": "f1fa7f6b378dda29aa4908a9b21433564f7bb487323ee68791d0db9af78f79bc",
+      "policy": "US",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_dns_overseas_part03",
+      "output": "rules/generated/mihomo/active/active_dns_overseas_part03.list",
+      "route": "RULE-SET,active_dns_overseas_part03,US"
+    },
+    {
+      "source": "surge/services/macbook/uu-remote.list",
+      "sha256": "b8fecfab00289dd8c7eb6e4caeef5952e05fe596eab293f348d986d6ac14b5ed",
+      "policy": "DIRECT",
+      "source_options": [],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "provider": "active_uu_remote",
+      "output": "rules/generated/mihomo/active/active_uu_remote.list",
+      "route": "RULE-SET,active_uu_remote,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/uu-remote-part02.list",
+      "sha256": "1a735a652f782defabad8d2dcdef36dccd3a4f473676bf52106ed8c5827caab6",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_uu_remote_part02",
+      "output": "rules/generated/mihomo/active/active_uu_remote_part02.list",
+      "route": "RULE-SET,active_uu_remote_part02,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/local-network.list",
+      "sha256": "906a5719a298137604bade2d716a9e3b12b75677ad7aafdaa5cfa73b766249ee",
+      "policy": "DIRECT",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "provider": "active_local_network",
+      "output": "rules/generated/mihomo/active/active_local_network.list",
+      "route": "RULE-SET,active_local_network,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/local-network-ipv6.list",
+      "sha256": "7f184dbb4d53b2b4c6090120d2334abdc675cd7137afcdc66234d2fc99d1ca95",
+      "policy": "DIRECT",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "provider": "active_local_network_ipv6",
+      "output": "rules/generated/mihomo/active/active_local_network_ipv6.list",
+      "route": "RULE-SET,active_local_network_ipv6,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/local-network-part02.list",
+      "sha256": "daa31537c6d0ace2e4f47365367b941bbaebb4b45d0d8cecf549d4e76483d484",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_local_network_part02",
+      "output": "rules/generated/mihomo/active/active_local_network_part02.list",
+      "route": "RULE-SET,active_local_network_part02,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/tiktok.list",
+      "sha256": "167737b5a44649ea6dffe040fc869873019c7091d5312257c13cbcfc187cbdd9",
+      "policy": "SOCIAL",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 44,
+      "count": 43,
+      "excluded": [
+        {
+          "rule": "USER-AGENT,TikTok*",
+          "reason": "No equivalent Mihomo routing rule"
+        }
+      ],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_tiktok",
+      "output": "rules/generated/mihomo/active/active_tiktok.list",
+      "route": "RULE-SET,active_tiktok,SOCIAL"
+    },
+    {
+      "source": "surge/services/macbook/instagram.list",
+      "sha256": "06e783263ac1d3c06017d19715040063b5d1f03d7b8f1982aced5dbd5091dabe",
+      "policy": "SOCIAL",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 11,
+      "count": 10,
+      "excluded": [
+        {
+          "rule": "USER-AGENT,Instagram*",
+          "reason": "No equivalent Mihomo routing rule"
+        }
+      ],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_instagram",
+      "output": "rules/generated/mihomo/active/active_instagram.list",
+      "route": "RULE-SET,active_instagram,SOCIAL"
+    },
+    {
+      "source": "surge/services/macbook/social-apps-mac.list",
+      "sha256": "8b33f0fd26bfd4dde27318f643c3cf5c93ca1885129664276951923fef4b6f2f",
+      "policy": "SOCIAL",
+      "source_options": [],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "provider": "active_social_apps_mac",
+      "output": "rules/generated/mihomo/active/active_social_apps_mac.list",
+      "route": "RULE-SET,active_social_apps_mac,SOCIAL"
+    },
+    {
+      "source": "surge/services/macbook/tailscale.list",
+      "sha256": "41be5d6cf54f3302a80d4e5548be70783a1ac591c8d2a39094cb96cb794a986e",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_tailscale",
+      "output": "rules/generated/mihomo/active/active_tailscale.list",
+      "route": "RULE-SET,active_tailscale,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/cn-banks.list",
+      "sha256": "f7f74e9b157c35440f11bd4608e072c4e6e8eefc045da0c6f7c864268caff82b",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 12,
+      "count": 12,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_cn_banks",
+      "output": "rules/generated/mihomo/active/active_cn_banks.list",
+      "route": "RULE-SET,active_cn_banks,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/government-services.list",
+      "sha256": "be64aba25eeeb261ee35f9f6952058cd9a81b4819e3bb38eb8c48b9cb4695873",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_government_services",
+      "output": "rules/generated/mihomo/active/active_government_services.list",
+      "route": "RULE-SET,active_government_services,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/cn-bank-gov-ip.list",
+      "sha256": "2aae2538eb56e535d44ad5760a779924e4b22231f67333846c6c29f5561ddf02",
+      "policy": "DIRECT",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 13,
+      "count": 13,
+      "excluded": [],
+      "provider": "active_cn_bank_gov_ip",
+      "output": "rules/generated/mihomo/active/active_cn_bank_gov_ip.list",
+      "route": "RULE-SET,active_cn_bank_gov_ip,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/qwen-international.list",
+      "sha256": "347f05853329ad346c1f3571e1457390ba16808059a838c6401f459cc2f06e02",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_qwen_international",
+      "output": "rules/generated/mihomo/active/active_qwen_international.list",
+      "route": "RULE-SET,active_qwen_international,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/qwen-domestic.list",
+      "sha256": "996c808115130049e2537ae2ce870749d8f7ebb4fc90191f282ee0440d39bc60",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_qwen_domestic",
+      "output": "rules/generated/mihomo/active/active_qwen_domestic.list",
+      "route": "RULE-SET,active_qwen_domestic,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/kimi.list",
+      "sha256": "77c7eec381d2d4a694dbba5b963fe3af04e8b13762dc790746a4ed564c4fd4ac",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_kimi",
+      "output": "rules/generated/mihomo/active/active_kimi.list",
+      "route": "RULE-SET,active_kimi,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/doubao.list",
+      "sha256": "7a7000360feee6831c7160c1910120d1d6f406df8de8d56fcda77326593970b7",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_doubao",
+      "output": "rules/generated/mihomo/active/active_doubao.list",
+      "route": "RULE-SET,active_doubao,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/glm.list",
+      "sha256": "a9218f510d4911a72bfb7dc805b21bac4e64e55a252328f23d03c8e54510238a",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_glm",
+      "output": "rules/generated/mihomo/active/active_glm.list",
+      "route": "RULE-SET,active_glm,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/minimax.list",
+      "sha256": "beb1ae6a924174c370b76c89039ec8118f278c7370f4490904cf879151b362a2",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_minimax",
+      "output": "rules/generated/mihomo/active/active_minimax.list",
+      "route": "RULE-SET,active_minimax,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/qwen-domestic-part02.list",
+      "sha256": "5071e1af90c1258670a5814ca5ad46dbe6ae97aae8d65f4721e1c59c2dffd8b1",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_qwen_domestic_part02",
+      "output": "rules/generated/mihomo/active/active_qwen_domestic_part02.list",
+      "route": "RULE-SET,active_qwen_domestic_part02,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/deepseek.list",
+      "sha256": "441b2030530a2b31f0b5578ddb89aef60c3fc5ed76413ce09a1eb5ab14b4a154",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_deepseek",
+      "output": "rules/generated/mihomo/active/active_deepseek.list",
+      "route": "RULE-SET,active_deepseek,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/apple-siri-ai.list",
+      "sha256": "ed7519960bfe4fff482f82fe5c9dcb924bbaeea1367e96b15de7d41316c0e808",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 18,
+      "count": 18,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_apple_siri_ai",
+      "output": "rules/generated/mihomo/active/active_apple_siri_ai.list",
+      "route": "RULE-SET,active_apple_siri_ai,AI"
+    },
+    {
+      "source": "surge/services/macbook/ai-applications.list",
+      "sha256": "5129a5789beed046f30e6f5f06db55af395a9b0a1ce47f7053ebd2389dc054f7",
+      "policy": "AI",
+      "source_options": [],
+      "source_count": 9,
+      "count": 9,
+      "excluded": [],
+      "provider": "active_ai_applications",
+      "output": "rules/generated/mihomo/active/active_ai_applications.list",
+      "route": "RULE-SET,active_ai_applications,AI"
+    },
+    {
+      "source": "surge/services/macbook/proxy-apps-mac.list",
+      "sha256": "9c0eb588440a38c284e8c76320058dc37bbee8743ba2d8e372b6734a1b6da310",
+      "policy": "PROXY",
+      "source_options": [],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "provider": "active_proxy_apps_mac",
+      "output": "rules/generated/mihomo/active/active_proxy_apps_mac.list",
+      "route": "RULE-SET,active_proxy_apps_mac,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/telegram-protocol.list",
+      "sha256": "47fa49fc9a2a80e284ae49a777150cbf63c5c03f4a2e30ca837bfc759fc7d853",
+      "policy": "PROXY",
+      "source_options": [],
+      "source_count": 1,
+      "count": 0,
+      "excluded": [
+        {
+          "rule": "PROTOCOL,MTProto",
+          "reason": "No equivalent Mihomo routing rule"
+        }
+      ]
+    },
+    {
+      "source": "surge/services/macbook/openai.list",
+      "sha256": "387c2844623e32a23e06c8ff4defe3fc6256423fe947cbdd35b89be5e7711b95",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 23,
+      "count": 23,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_openai",
+      "output": "rules/generated/mihomo/active/active_openai.list",
+      "route": "RULE-SET,active_openai,AI"
+    },
+    {
+      "source": "surge/services/macbook/anthropic.list",
+      "sha256": "a389ad0cdbec61cbed7bc3ad86002d1c1e9b0370cd6c2a3df238a26032de4220",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 11,
+      "count": 11,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_anthropic",
+      "output": "rules/generated/mihomo/active/active_anthropic.list",
+      "route": "RULE-SET,active_anthropic,AI"
+    },
+    {
+      "source": "surge/services/macbook/ai-platforms.list",
+      "sha256": "e4db38fe3a6a8a87578340d89b4010e0ed29c12e3cc373d63b5c646a63e472ea",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_ai_platforms",
+      "output": "rules/generated/mihomo/active/active_ai_platforms.list",
+      "route": "RULE-SET,active_ai_platforms,AI"
+    },
+    {
+      "source": "surge/services/macbook/telegram.list",
+      "sha256": "e50e4395beeb28495ae51c25e1bc49ad23adde26eed06fe600953a5f93754a26",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 14,
+      "count": 14,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_telegram",
+      "output": "rules/generated/mihomo/active/active_telegram.list",
+      "route": "RULE-SET,active_telegram,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/telegram-ip.list",
+      "sha256": "1f57c407edb36fa641aad8fe28a529a61aa4afd8d4a9ed6ad7ebbb0359558997",
+      "policy": "PROXY",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 14,
+      "count": 14,
+      "excluded": [],
+      "provider": "active_telegram_ip",
+      "output": "rules/generated/mihomo/active/active_telegram_ip.list",
+      "route": "RULE-SET,active_telegram_ip,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/openai-voice.list",
+      "sha256": "f7639a313b6fd9c67f27800382d3b7f72a404f5b7ca45ff45884de68f048a964",
+      "policy": "AI",
+      "source_options": [
+        "no-resolve"
+      ],
+      "source_count": 402,
+      "count": 402,
+      "excluded": [],
+      "provider": "active_openai_voice",
+      "output": "rules/generated/mihomo/active/active_openai_voice.list",
+      "route": "RULE-SET,active_openai_voice,AI"
+    },
+    {
+      "source": "surge/services/macbook/meituan.list",
+      "sha256": "b597aa5dafcd2c44356da21789f69d9c83e02abf3e816e0658b3e3b53a5df22a",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_meituan",
+      "output": "rules/generated/mihomo/active/active_meituan.list",
+      "route": "RULE-SET,active_meituan,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/eastmoney.list",
+      "sha256": "156ef1f607bda48765583ebd3871c0dfcdfef660b0e432c8134f86a9c6688567",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_eastmoney",
+      "output": "rules/generated/mihomo/active/active_eastmoney.list",
+      "route": "RULE-SET,active_eastmoney,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/apple-store-music.list",
+      "sha256": "82ecb88f3be1e3552d50d83e053d09139ef9c65f898d722a51889b630dd8bb59",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_apple_store_music",
+      "output": "rules/generated/mihomo/active/active_apple_store_music.list",
+      "route": "RULE-SET,active_apple_store_music,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/exam-prep.list",
+      "sha256": "99a99c10d2acec23b0a78273cfa16ae140de9417802c9eaa61332f2d0402de19",
+      "policy": "DIRECT",
+      "source_options": [],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "provider": "active_exam_prep",
+      "output": "rules/generated/mihomo/active/active_exam_prep.list",
+      "route": "RULE-SET,active_exam_prep,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/gemini.list",
+      "sha256": "3b63f6d6e88114fa3ae3cbda12c163173c17eb9a5668e4ac6c59a5859a6a7db4",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 7,
+      "count": 7,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_gemini",
+      "output": "rules/generated/mihomo/active/active_gemini.list",
+      "route": "RULE-SET,active_gemini,AI"
+    },
+    {
+      "source": "surge/services/macbook/gemini-part02.list",
+      "sha256": "54df5e397aeb77c7ae4573fc125cf9602269a00d1998b80bd50f0b02f27fe50f",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_gemini_part02",
+      "output": "rules/generated/mihomo/active/active_gemini_part02.list",
+      "route": "RULE-SET,active_gemini_part02,AI"
+    },
+    {
+      "source": "surge/services/macbook/bytedance-api.list",
+      "sha256": "e0a98ec017c0f8c281988fa2613bff71c9ad43de892bb3eb865bd92967849ed8",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_bytedance_api",
+      "output": "rules/generated/mihomo/active/active_bytedance_api.list",
+      "route": "RULE-SET,active_bytedance_api,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/weread.list",
+      "sha256": "4a7a83c8077257807e5aa22d8f4b3a72dfd9401739d4fcb0cf34d29949bfa385",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_weread",
+      "output": "rules/generated/mihomo/active/active_weread.list",
+      "route": "RULE-SET,active_weread,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/tencent.list",
+      "sha256": "4c514e91f2af257ef6f5ef20472d3ed55f0257c9477ecda160eed61aa1573a4a",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 14,
+      "count": 14,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_tencent",
+      "output": "rules/generated/mihomo/active/active_tencent.list",
+      "route": "RULE-SET,active_tencent,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/feishu.list",
+      "sha256": "ca13de63e16ca2a69a4a28b2ad1681334865799ece904fdd2c824c065390cbaa",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 24,
+      "count": 24,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_feishu",
+      "output": "rules/generated/mihomo/active/active_feishu.list",
+      "route": "RULE-SET,active_feishu,DIRECT"
+    },
+    {
+      "source": "rules/generated/surge/china/bilibili_pcdn.list",
+      "sha256": "3c70d3b38a49b8c183ed11597cc8dc9a171394ddb82bb2388e7d4f35a862eb68",
+      "policy": "REJECT",
+      "source_options": [],
+      "source_count": 78,
+      "count": 78,
+      "excluded": [],
+      "provider": "active_bilibili_pcdn",
+      "output": "rules/generated/mihomo/active/active_bilibili_pcdn.list",
+      "route": "RULE-SET,active_bilibili_pcdn,REJECT"
+    },
+    {
+      "source": "surge/services/macbook/bilibili.list",
+      "sha256": "24932337dfc89ec026255d18e27712f38afc6d70700260423587d0bb78a46975",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 26,
+      "count": 26,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_bilibili",
+      "output": "rules/generated/mihomo/active/active_bilibili.list",
+      "route": "RULE-SET,active_bilibili,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/iqiyi.list",
+      "sha256": "e8bd38b486b52e888a60226461d96a3f4f6f330f5c94121c4b61e0b5a36e6792",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_iqiyi",
+      "output": "rules/generated/mihomo/active/active_iqiyi.list",
+      "route": "RULE-SET,active_iqiyi,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/youku.list",
+      "sha256": "3092e479e7a8451b2afcb273bc8296dd1d443f693e59e5788b869eb386c28599",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_youku",
+      "output": "rules/generated/mihomo/active/active_youku.list",
+      "route": "RULE-SET,active_youku,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/alibaba-commerce.list",
+      "sha256": "3a75020f802863f1e7e9442e5479502cc41e4d53ab594259110fef4e0db443c0",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 14,
+      "count": 14,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_alibaba_commerce",
+      "output": "rules/generated/mihomo/active/active_alibaba_commerce.list",
+      "route": "RULE-SET,active_alibaba_commerce,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/jd.list",
+      "sha256": "ec6cb9a7b243fab04f032431fb570aa08328d0bdfe89888364f1b732cb5036a2",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 9,
+      "count": 9,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_jd",
+      "output": "rules/generated/mihomo/active/active_jd.list",
+      "route": "RULE-SET,active_jd,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/pinduoduo.list",
+      "sha256": "c850ca8dd8c4fb2e2def30b40050282230b4cb9bbba1e8f4e360a88e5081cc86",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 7,
+      "count": 7,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_pinduoduo",
+      "output": "rules/generated/mihomo/active/active_pinduoduo.list",
+      "route": "RULE-SET,active_pinduoduo,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/suning.list",
+      "sha256": "590da537c8779f8b1f33b3fc3a4628e8817cbfe64d1fb4e6e5ca672a8b25bdd7",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_suning",
+      "output": "rules/generated/mihomo/active/active_suning.list",
+      "route": "RULE-SET,active_suning,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/vipshop.list",
+      "sha256": "4badd07def20b9b8a53e1c5c9aed81db036c63890a65186187d2b2a23b95b67c",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_vipshop",
+      "output": "rules/generated/mihomo/active/active_vipshop.list",
+      "route": "RULE-SET,active_vipshop,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/goofish.list",
+      "sha256": "dd5db7009af79b51adf52f159b5a0aa9d434489d48e4bb84084263f203227459",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_goofish",
+      "output": "rules/generated/mihomo/active/active_goofish.list",
+      "route": "RULE-SET,active_goofish,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/baidu.list",
+      "sha256": "999c11f9f08a05e68206878be8d18c085e7628bb2b9ec7514d8f2dc2eee5bdbe",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_baidu",
+      "output": "rules/generated/mihomo/active/active_baidu.list",
+      "route": "RULE-SET,active_baidu,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/quark.list",
+      "sha256": "9012abdeadab6830086978d087b91d7af2b5512b146ab9e776f6e394caac7978",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_quark",
+      "output": "rules/generated/mihomo/active/active_quark.list",
+      "route": "RULE-SET,active_quark,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/ireader.list",
+      "sha256": "7d8145585a0a0d1ded0317d49d672472343c514974fbd6bcc0ed6ddc8216018f",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_ireader",
+      "output": "rules/generated/mihomo/active/active_ireader.list",
+      "route": "RULE-SET,active_ireader,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/lark.list",
+      "sha256": "804701a0946e83827a0d07af3427553bf1bcbb9ffbf1d84cf6ed6b294ee4f1c2",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_lark",
+      "output": "rules/generated/mihomo/active/active_lark.list",
+      "route": "RULE-SET,active_lark,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/apple-media.list",
+      "sha256": "86f42083d1e7f0816e92d01e18b753b72fe8083e7385d64178ef1735ee126e30",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_apple_media",
+      "output": "rules/generated/mihomo/active/active_apple_media.list",
+      "route": "RULE-SET,active_apple_media,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/apple.list",
+      "sha256": "049db6b4bdcb06a08fe8deb0fe6bd9441cac8d28e5cc24bcddc2ab2e1555226b",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 7,
+      "count": 7,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_apple",
+      "output": "rules/generated/mihomo/active/active_apple.list",
+      "route": "RULE-SET,active_apple,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/netflix.list",
+      "sha256": "918e76a187ee3be16c02134bffe6792062aa387fc140fb8c15f7c78efae3f49d",
+      "policy": "NETFLIX",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_netflix",
+      "output": "rules/generated/mihomo/active/active_netflix.list",
+      "route": "RULE-SET,active_netflix,NETFLIX"
+    },
+    {
+      "source": "surge/services/macbook/playstation.list",
+      "sha256": "dfb3cc5656aaf2dd145643aeed1c4f620294203947c87bd789376c50686c4f11",
+      "policy": "PLAYSTATION",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_playstation",
+      "output": "rules/generated/mihomo/active/active_playstation.list",
+      "route": "RULE-SET,active_playstation,PLAYSTATION"
+    },
+    {
+      "source": "surge/services/macbook/steam.list",
+      "sha256": "14af7974fb03815532e4a38bf2b78985ee520eb78f640b00f746df64ff1d887c",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_steam",
+      "output": "rules/generated/mihomo/active/active_steam.list",
+      "route": "RULE-SET,active_steam,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/grok.list",
+      "sha256": "343b1afb22aa44e2a0cca282550b348b312c1bd5fe74afa9819a35b9a4b7ea3b",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_grok",
+      "output": "rules/generated/mihomo/active/active_grok.list",
+      "route": "RULE-SET,active_grok,AI"
+    },
+    {
+      "source": "surge/services/macbook/x-grok.list",
+      "sha256": "72856cc264f104a64bc47d3f3c1a5801ba454d675cb6aa1da59039baf3a6de44",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_x_grok",
+      "output": "rules/generated/mihomo/active/active_x_grok.list",
+      "route": "RULE-SET,active_x_grok,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/youtube.list",
+      "sha256": "984592fa8bddacd4395db02e8dd1f934b7e3dd3ef45a2ac7cd4ed2e6c3c8383f",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 9,
+      "count": 9,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_youtube",
+      "output": "rules/generated/mihomo/active/active_youtube.list",
+      "route": "RULE-SET,active_youtube,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/google.list",
+      "sha256": "4fb71e597aac43dacbb1370f9ca739f7f7570253d1e16e99510119552c75cf84",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 6,
+      "count": 6,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_google",
+      "output": "rules/generated/mihomo/active/active_google.list",
+      "route": "RULE-SET,active_google,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/github.list",
+      "sha256": "1ea9bf2ee11c4486cdfbd03e0f38a0695211552b46234aab8142d8a78990b8ed",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 3,
+      "count": 3,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_github",
+      "output": "rules/generated/mihomo/active/active_github.list",
+      "route": "RULE-SET,active_github,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/huggingface.list",
+      "sha256": "a7a823c940c8796f058013853b345b7256b754636cb43e2beb74de6e435eb01e",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_huggingface",
+      "output": "rules/generated/mihomo/active/active_huggingface.list",
+      "route": "RULE-SET,active_huggingface,AI"
+    },
+    {
+      "source": "surge/services/macbook/ollama.list",
+      "sha256": "17a3acd671fb23487ef5c20d8446f4b583d853af95d2ee22ec319c8d90b11da0",
+      "policy": "AI",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_ollama",
+      "output": "rules/generated/mihomo/active/active_ollama.list",
+      "route": "RULE-SET,active_ollama,AI"
+    },
+    {
+      "source": "surge/services/macbook/notion.list",
+      "sha256": "f5de812532a5b6937bec469736684fcd287a8d8dbfef334c39a35c2e9376e665",
+      "policy": "NOTION",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 7,
+      "count": 7,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_notion",
+      "output": "rules/generated/mihomo/active/active_notion.list",
+      "route": "RULE-SET,active_notion,NOTION"
+    },
+    {
+      "source": "surge/services/macbook/discord.list",
+      "sha256": "2f77b4709957834b082935ee0b52d4ec926f9be6a04ce6bd291e122b72a07c99",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 5,
+      "count": 5,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_discord",
+      "output": "rules/generated/mihomo/active/active_discord.list",
+      "route": "RULE-SET,active_discord,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/whatsapp.list",
+      "sha256": "88127a772a32c9c37e69d24bf90773ba6a693740b9e9fb9a9880e7a8a5661aaa",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_whatsapp",
+      "output": "rules/generated/mihomo/active/active_whatsapp.list",
+      "route": "RULE-SET,active_whatsapp,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/onedrive.list",
+      "sha256": "7cc3ef76f1a005fa826216fbf56344926c5e46667cafe1fbd957f23e2fd1eebd",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 4,
+      "count": 4,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_onedrive",
+      "output": "rules/generated/mihomo/active/active_onedrive.list",
+      "route": "RULE-SET,active_onedrive,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/pikpak.list",
+      "sha256": "6083dca1a3cfd7e3e55205150fb95381f6f0430fa8b341625a8438fc2eb343aa",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_pikpak",
+      "output": "rules/generated/mihomo/active/active_pikpak.list",
+      "route": "RULE-SET,active_pikpak,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/surge.list",
+      "sha256": "c5860c4fe5a8af6e9519ef89c8fc39582a06f38cd4188919a1cf8f6f213d3de0",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_surge",
+      "output": "rules/generated/mihomo/active/active_surge.list",
+      "route": "RULE-SET,active_surge,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/cloudflare-reporting.list",
+      "sha256": "86f1d7f4f05245b685b00847b80344c8d9be1707735c212405bb6897384703b2",
+      "policy": "PROXY",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_cloudflare_reporting",
+      "output": "rules/generated/mihomo/active/active_cloudflare_reporting.list",
+      "route": "RULE-SET,active_cloudflare_reporting,PROXY"
+    },
+    {
+      "source": "surge/services/macbook/china-tld.list",
+      "sha256": "f3cbc2b85cbb9820a4284cf6cb0a8d15d9e1774c4fd07efcc68647581a6b1f0e",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_china_tld",
+      "output": "rules/generated/mihomo/active/active_china_tld.list",
+      "route": "RULE-SET,active_china_tld,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/wps.list",
+      "sha256": "a6d1b32fafa8d62365ac94acbe44b507b80f801d513a82fa7c51dd42451e8cce",
+      "policy": "DIRECT",
+      "source_options": [
+        "extended-matching"
+      ],
+      "source_count": 2,
+      "count": 2,
+      "excluded": [],
+      "limitation": "Surge extended-matching has no per-rule-set Mihomo equivalent; hostname matching retained",
+      "provider": "active_wps",
+      "output": "rules/generated/mihomo/active/active_wps.list",
+      "route": "RULE-SET,active_wps,DIRECT"
+    },
+    {
+      "source": "surge/services/macbook/chrome-remote-desktop.list",
+      "sha256": "f9582b9562bd79302fb9ba1c4bb3a64b4cfb924d63df9cd8be73c3978ed21417",
+      "policy": "PROXY",
+      "source_options": [],
+      "source_count": 1,
+      "count": 1,
+      "excluded": [],
+      "provider": "active_chrome_remote_desktop",
+      "output": "rules/generated/mihomo/active/active_chrome_remote_desktop.list",
+      "route": "RULE-SET,active_chrome_remote_desktop,PROXY"
+    },
+    {
+      "source_rule": "RULE-SET,SYSTEM,DIRECT,no-resolve",
+      "reason": "Surge built-in SYSTEM membership is not a portable rule set"
+    },
+    {
+      "source_rule": "GEOIP,CN,DIRECT,no-resolve",
+      "route": "GEOIP,CN,DIRECT,no-resolve"
+    },
+    {
+      "source_rule": "FINAL,PROXY,dns-failed",
+      "route": "MATCH,PROXY",
+      "limitation": "Surge dns-failed option has no exact Mihomo equivalent"
+    }
+  ]
+}

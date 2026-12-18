@@ -7,3 +7,10 @@ DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,wechatapp.com
+DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN,ptlogin2.tencent.com
+DOMAIN-WILDCARD,tcpconn*.tencent.com

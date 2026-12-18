@@ -2,3 +2,10 @@
 # Policy/options and ordering are defined by the parent profile.
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,3.cn
+DOMAIN-SUFFIX,jingdong.com
+DOMAIN-SUFFIX,360buy.com
+DOMAIN-SUFFIX,jdpay.com
+DOMAIN-SUFFIX,baitiao.com
+DOMAIN-SUFFIX,jdwl.com
+DOMAIN-SUFFIX,jdl.com

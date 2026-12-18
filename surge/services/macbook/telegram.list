@@ -2,3 +2,15 @@
 # Policy/options and ordering are defined by the parent profile.
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,telegram.dog
+DOMAIN-SUFFIX,telegramdownload.com
+DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,telegram-cdn.org
+DOMAIN-SUFFIX,cdn-telegram.org
+DOMAIN-SUFFIX,graph.org
+DOMAIN-SUFFIX,tg.dev
+DOMAIN-SUFFIX,telegram.space
+DOMAIN-SUFFIX,fragment.com

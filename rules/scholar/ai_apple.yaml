@@ -82,3 +82,7 @@ DOMAIN-SUFFIX,notion.new
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,notion-static.com
+
+# Notion attachments and dedicated inbound network: https://www.notion.com/help/allowlist-ip
+DOMAIN-SUFFIX,notionusercontent.com
+IP-CIDR,208.103.161.0/24,no-resolve

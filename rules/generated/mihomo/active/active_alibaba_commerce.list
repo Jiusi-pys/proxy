@@ -1,0 +1,15 @@
+# Generated from surge/services/macbook/alibaba-commerce.list
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,tmall.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipaydns.com
+DOMAIN-SUFFIX,alipaydev.com
+DOMAIN-SUFFIX,tb.cn
+DOMAIN-SUFFIX,tmall.hk
+DOMAIN-SUFFIX,etao.com
+DOMAIN,g.alicdn.com
+DOMAIN,gw.alicdn.com
+DOMAIN,img.alicdn.com
+DOMAIN,o.alicdn.com

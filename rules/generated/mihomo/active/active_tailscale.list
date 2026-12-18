@@ -1,0 +1,4 @@
+# Generated from surge/services/macbook/tailscale.list
+DOMAIN,controlplane.tailscale.com
+DOMAIN,login.tailscale.com
+DOMAIN-SUFFIX,tailscale.com

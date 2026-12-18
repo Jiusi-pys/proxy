@@ -1,0 +1,8 @@
+# Service: apple-store-music
+# Apple store and music content. Other Apple media keep their existing exceptions.
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,itunes-apple.com
+DOMAIN,aod.itunes.apple.com.edgesuite.net

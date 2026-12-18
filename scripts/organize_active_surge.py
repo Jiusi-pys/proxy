@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 import json
+from functools import lru_cache
 from pathlib import Path
 import re
 
@@ -11,9 +12,25 @@ CLI='/Applications/Surge.app/Contents/Applications/surge-cli'
 SECTION=re.compile(r'(?ms)^\[Rule\]\n(.*?)(?=^\[|\Z)')
 
 
+@lru_cache(maxsize=None)
+def service_rules(name):
+    source = ROOT / 'surge/services/macbook' / (name + '.list')
+    return {line for line in source.read_text().splitlines() if line and not line.startswith('#')}
+
+
+@lru_cache(maxsize=None)
+def service_domains(name):
+    return {line.split(',', 1)[1] for line in service_rules(name)
+            if line.startswith(('DOMAIN,', 'DOMAIN-SUFFIX,'))}
+
+
 def service(line):
     kind,value,policy,*options=line.split(',')
     if kind in ('FINAL','GEOIP','RULE-SET'):return None
+    entry = f'{kind},{value}'
+    for name in ('tiktok', 'instagram', 'social-apps-mac', 'proxy-apps-mac'):
+        if entry in service_rules(name):
+            return name
     if kind=='PROTOCOL':return 'telegram-protocol'
     if kind=='PROCESS-NAME':
         if 'UURemote' in value:return 'uu-remote'
@@ -21,8 +38,10 @@ def service(line):
         return 'ai-applications'
     if value in ('cloudflare-dns.com','1.1.1.1/32','223.5.5.5/32','223.6.6.6/32','dns.alidns.com','dns.google','dns.quad9.net','dns.adguard.com'):
         return 'dns-'+('domestic' if policy=='DIRECT' else 'overseas')
+    if kind=='IP-CIDR' and value=='208.103.161.0/24':return 'notion'
     if kind in ('IP-CIDR','IP-CIDR6') or value in ('localhost','local'):return 'local-network'
     groups={
+      'exam-prep':['fenbi.com','fbstatic.cn','huatu.com','offcn.com','xue.eoffcn.com'],
       'uu-remote':['nrd.nie.163.com','proxima.nie.netease.com','shence-api.mumu.163.com'],
       'tailscale':['controlplane.tailscale.com','login.tailscale.com','tailscale.com'],
       'gemini':['gemini.google.com','aistudio.google.com','generativelanguage.googleapis.com','ai.google.dev','makersuite.google.com','aiplatform.googleapis.com','vertexai.googleapis.com','*-aiplatform.googleapis.com'],
@@ -33,24 +52,24 @@ def service(line):
       'kimi':['kimi.com','kimi.ai','moonshot.cn'], 'doubao':['doubao.com','zijieapi.com'],
       'glm':['chatglm.cn','zhipuai.cn','bigmodel.cn'],'minimax':['minimaxi.com','minimax.chat'],
       'tencent':['qq.com','wechat.com','weixin.com','servicewechat.com','qpic.cn','qlogo.cn','tenpay.com'],
-      'feishu':['feishu.cn','feishu.com','feishu.net','feishucdn.com'],
-      'bilibili':['bilibili.com','biliapi.com','biliapi.net','bilivideo.com','hdslb.com'],
+      'feishu':service_domains('feishu'), 'bilibili':service_domains('bilibili'),
       'iqiyi':['iqiyi.com','iqiyipic.com'],'youku':['youku.com'],
       'alibaba-commerce':['taobao.com','tmall.com','alipay.com'],'jd':['jd.com','360buyimg.com'],
-      'pinduoduo':['pinduoduo.com','yangkeduo.com'],'goofish':['goofish.com'],
+      'pinduoduo':['pinduoduo.com','yangkeduo.com'],'goofish':service_domains('goofish'),
       'baidu':['baidu.com','baidupcs.com'],'quark':['quark.cn','myquark.cn'],
       'weread':['weread.qq.com'],'ireader':['ireader.com','zhangyue.com'],
-      'government-services':['gd.gov.cn','hdhwqx.cn'],'lark':['larksuite.com','larkoffice.com'],
+      'government-services':['gd.gov.cn','hdhwqx.cn'],'lark':['larksuite.com'],
       'apple-media':['news.apple.com','news-edge.apple.com','news-content.apple.com','tv.apple.com','apple.news'],
       'apple':['apple.com','icloud.com','icloud-content.com','apple-cloudkit.com','mzstatic.com','cdn-apple.com','apple-dns.net'],
       'netflix':['netflix.com','netflix.net','nflxvideo.net','nflximg.net','nflxso.net','nflxext.com'],
       'playstation':['playstation.com','playstation.net','sonyentertainmentnetwork.com'],
       'steam':['steampowered.com','steamcommunity.com','steamstatic.com','steamcontent.com','steamserver.net'],
       'google':['google.com','googleapis.com','googleusercontent.com','gstatic.com','gvt1.com','gvt2.com'],
-      'youtube':['youtube.com','youtube-nocookie.com','youtu.be','ytimg.com','googlevideo.com'],
+      'youtube':['youtube.com','youtube-nocookie.com','youtu.be','ytimg.com','googlevideo.com','youtubei.googleapis.com','youtube.googleapis.com','yt3.ggpht.com','yt3.googleusercontent.com'],
+      'x-grok':['x.com', 'twitter.com', 'twimg.com', 't.co', 'grok.com', 'x.ai'],
       'github':['github.com','githubusercontent.com','githubassets.com'],
       'huggingface':['huggingface.co','hf.co'],'ollama':['ollama.com','ollama.ai'],
-      'notion':['notion.so','notion.com','notion.site','notionusercontent.com','notion-static.com'],
+      'notion':['notion.so','notion.com','notion.site','notionusercontent.com','notion-static.com','notion.new'],
       'discord':['discord.com','discord.gg','discordapp.com','discordapp.net','discord.media'],
       'telegram':['telegram.org','t.me'],'whatsapp':['whatsapp.com','whatsapp.net'],
       'onedrive':['onedrive.com','1drv.com','onedrive.live.com','sharepoint.com'],

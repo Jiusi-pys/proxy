@@ -1,0 +1,3 @@
+# Generated from surge/services/macbook/proxy-apps-mac.list
+PROCESS-PATH-REGEX,^/Applications/Telegram\.app/.*$
+PROCESS-PATH-REGEX,^/Applications/Telegram\ Desktop\.app/.*$

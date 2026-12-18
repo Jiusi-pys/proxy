@@ -4,3 +4,24 @@ DOMAIN-SUFFIX,feishu.cn
 DOMAIN-SUFFIX,feishu.com
 DOMAIN-SUFFIX,feishu.net
 DOMAIN-SUFFIX,feishucdn.com
+DOMAIN-SUFFIX,larkoffice.com
+DOMAIN-SUFFIX,feishudoc.cn
+DOMAIN-SUFFIX,feishudoc.com
+DOMAIN-SUFFIX,feishuoffice.cn
+DOMAIN-SUFFIX,feishuoffice.com
+DOMAIN-SUFFIX,feishuhuiyi.cn
+DOMAIN-SUFFIX,feishuhuiyi.com
+DOMAIN-SUFFIX,feishumeetings.cn
+DOMAIN-SUFFIX,feishumeetings.com
+DOMAIN-SUFFIX,feishuvc.cn
+DOMAIN-SUFFIX,feishuvc.com
+DOMAIN-SUFFIX,feishuimg.com
+DOMAIN-SUFFIX,feishupkg.com
+DOMAIN-SUFFIX,feishuapp-cdn.net
+DOMAIN-SUFFIX,feishuapp.com
+DOMAIN-SUFFIX,feishuapp.cn
+DOMAIN-SUFFIX,feishukacdn.com
+DOMAIN-SUFFIX,feishu-3rd-party-services.com
+DOMAIN-SUFFIX,securityfs.cn
+# Exact CDN hosts used by this service.
+DOMAIN,unpkg.byted-static.com

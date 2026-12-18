@@ -1,0 +1,4 @@
+# Generated from surge/services/macbook/local-network-ipv6.list
+IP-CIDR6,::1/128,no-resolve
+IP-CIDR6,fc00::/7,no-resolve
+IP-CIDR6,fe80::/10,no-resolve

@@ -1,0 +1,4 @@
+# Generated from surge/services/macbook/dns-overseas-part03.list
+DOMAIN,dns.google
+DOMAIN,dns.quad9.net
+DOMAIN,dns.adguard.com

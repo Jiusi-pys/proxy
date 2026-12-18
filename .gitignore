@@ -1,1 +1,3 @@
 clash_software/
+__pycache__/
+.venv/

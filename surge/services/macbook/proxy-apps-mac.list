@@ -1,0 +1,3 @@
+# Service: proxy-apps-mac
+PROCESS-NAME,/Applications/Telegram.app/
+PROCESS-NAME,/Applications/Telegram Desktop.app/

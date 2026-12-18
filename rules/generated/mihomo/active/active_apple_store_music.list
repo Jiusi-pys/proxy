@@ -1,0 +1,7 @@
+# Generated from surge/services/macbook/apple-store-music.list
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,itunes-apple.com
+DOMAIN,aod.itunes.apple.com.edgesuite.net

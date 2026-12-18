@@ -6,3 +6,6 @@ PROCESS-NAME,codex
 PROCESS-NAME,Claude
 PROCESS-NAME,"Claude Helper"
 PROCESS-NAME,"Cursor Helper"
+PROCESS-NAME,/Applications/Codex.app/
+PROCESS-NAME,/Applications/Claude.app/
+PROCESS-NAME,claude

@@ -1,0 +1,4 @@
+# Generated from surge/services/macbook/uu-remote.list
+PROCESS-PATH-REGEX,^/Applications/UURemote\.app/.*$
+PROCESS-NAME,UURemoteServer
+PROCESS-NAME,UURemote

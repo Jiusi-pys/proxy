@@ -1,0 +1,3 @@
+# Standalone Grok and xAI API. X shares its own web origin with @grok.
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai

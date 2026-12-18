@@ -5,3 +5,6 @@ DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,notion-static.com
+# Notion dedicated inbound network: https://www.notion.com/help/allowlist-ip
+DOMAIN-SUFFIX,notion.new
+IP-CIDR,208.103.161.0/24,no-resolve

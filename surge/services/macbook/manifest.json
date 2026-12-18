@@ -1,5 +1,5 @@
 {
-  "services": 52,
+  "services": 72,
   "lists": [
     {
       "service": "dns-overseas",
@@ -13,7 +13,7 @@
     {
       "service": "dns-overseas",
       "file": "dns-overseas-part02.list",
-      "policy": "US",
+      "policy": "SOCIAL",
       "options": [
         "no-resolve"
       ],
@@ -90,6 +90,31 @@
       "count": 2
     },
     {
+      "service": "tiktok",
+      "file": "tiktok.list",
+      "policy": "SOCIAL",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 44
+    },
+    {
+      "service": "instagram",
+      "file": "instagram.list",
+      "policy": "SOCIAL",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 11
+    },
+    {
+      "service": "social-apps-mac",
+      "file": "social-apps-mac.list",
+      "policy": "SOCIAL",
+      "options": [],
+      "count": 2
+    },
+    {
       "service": "tailscale",
       "file": "tailscale.list",
       "policy": "PROXY",
@@ -99,56 +124,40 @@
       "count": 3
     },
     {
-      "service": "telegram-protocol",
-      "file": "telegram-protocol.list",
-      "policy": "PROXY",
-      "options": [],
-      "count": 1
-    },
-    {
-      "service": "gemini",
-      "file": "gemini.list",
-      "policy": "SCHOLAR",
+      "service": "cn-banks",
+      "file": "cn-banks.list",
+      "policy": "DIRECT",
       "options": [
         "extended-matching"
       ],
-      "count": 7
+      "count": 12
     },
     {
-      "service": "qwen-international",
-      "file": "qwen-international.list",
-      "policy": "SCHOLAR",
-      "options": [
-        "extended-matching"
-      ],
-      "count": 1
-    },
-    {
-      "service": "openai",
-      "file": "openai.list",
-      "policy": "SCHOLAR",
+      "service": "government-services",
+      "file": "government-services.list",
+      "policy": "DIRECT",
       "options": [
         "extended-matching"
       ],
       "count": 4
     },
     {
-      "service": "anthropic",
-      "file": "anthropic.list",
-      "policy": "SCHOLAR",
+      "service": "cn-bank-gov-ip",
+      "file": "cn-bank-gov-ip.list",
+      "policy": "DIRECT",
+      "options": [
+        "no-resolve"
+      ],
+      "count": 13
+    },
+    {
+      "service": "qwen-international",
+      "file": "qwen-international.list",
+      "policy": "DIRECT",
       "options": [
         "extended-matching"
       ],
       "count": 2
-    },
-    {
-      "service": "gemini",
-      "file": "gemini-part02.list",
-      "policy": "SCHOLAR",
-      "options": [
-        "extended-matching"
-      ],
-      "count": 1
     },
     {
       "service": "qwen-domestic",
@@ -166,7 +175,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 3
+      "count": 4
     },
     {
       "service": "doubao",
@@ -175,7 +184,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 2
+      "count": 1
     },
     {
       "service": "glm",
@@ -184,7 +193,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 3
+      "count": 4
     },
     {
       "service": "minimax",
@@ -193,11 +202,174 @@
       "options": [
         "extended-matching"
       ],
-      "count": 2
+      "count": 3
     },
     {
       "service": "qwen-domestic",
       "file": "qwen-domestic-part02.list",
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 4
+    },
+    {
+      "service": "deepseek",
+      "file": "deepseek.list",
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 1
+    },
+    {
+      "service": "apple-siri-ai",
+      "file": "apple-siri-ai.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 18
+    },
+    {
+      "service": "ai-applications",
+      "file": "ai-applications.list",
+      "policy": "AI",
+      "options": [],
+      "count": 9
+    },
+    {
+      "service": "proxy-apps-mac",
+      "file": "proxy-apps-mac.list",
+      "count": 2,
+      "policy": "PROXY",
+      "options": []
+    },
+    {
+      "service": "telegram-protocol",
+      "file": "telegram-protocol.list",
+      "policy": "PROXY",
+      "options": [],
+      "count": 1
+    },
+    {
+      "service": "openai",
+      "file": "openai.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 23
+    },
+    {
+      "service": "anthropic",
+      "file": "anthropic.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 11
+    },
+    {
+      "service": "ai-platforms",
+      "file": "ai-platforms.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 5
+    },
+    {
+      "service": "telegram",
+      "file": "telegram.list",
+      "policy": "PROXY",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 14
+    },
+    {
+      "service": "telegram-ip",
+      "file": "telegram-ip.list",
+      "count": 14,
+      "policy": "PROXY",
+      "options": [
+        "no-resolve"
+      ]
+    },
+    {
+      "service": "openai-voice",
+      "file": "openai-voice.list",
+      "count": 402,
+      "policy": "AI",
+      "options": [
+        "no-resolve"
+      ]
+    },
+    {
+      "service": "meituan",
+      "file": "meituan.list",
+      "count": 6,
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ]
+    },
+    {
+      "service": "eastmoney",
+      "file": "eastmoney.list",
+      "count": 6,
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ]
+    },
+    {
+      "service": "apple-store-music",
+      "file": "apple-store-music.list",
+      "count": 6,
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ]
+    },
+    {
+      "service": "exam-prep",
+      "file": "exam-prep.list",
+      "policy": "DIRECT",
+      "options": [],
+      "count": 5
+    },
+    {
+      "service": "gemini",
+      "file": "gemini.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 7
+    },
+    {
+      "service": "gemini",
+      "file": "gemini-part02.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 1
+    },
+    {
+      "service": "bytedance-api",
+      "file": "bytedance-api.list",
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 1
+    },
+    {
+      "service": "weread",
+      "file": "weread.list",
       "policy": "DIRECT",
       "options": [
         "extended-matching"
@@ -211,7 +383,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 7
+      "count": 14
     },
     {
       "service": "feishu",
@@ -220,7 +392,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 4
+      "count": 24
     },
     {
       "service": "bilibili",
@@ -229,7 +401,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 5
+      "count": 26
     },
     {
       "service": "iqiyi",
@@ -256,7 +428,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 3
+      "count": 14
     },
     {
       "service": "jd",
@@ -265,11 +437,29 @@
       "options": [
         "extended-matching"
       ],
-      "count": 2
+      "count": 9
     },
     {
       "service": "pinduoduo",
       "file": "pinduoduo.list",
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 7
+    },
+    {
+      "service": "suning",
+      "file": "suning.list",
+      "policy": "DIRECT",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 3
+    },
+    {
+      "service": "vipshop",
+      "file": "vipshop.list",
       "policy": "DIRECT",
       "options": [
         "extended-matching"
@@ -283,7 +473,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 1
+      "count": 5
     },
     {
       "service": "baidu",
@@ -304,26 +494,8 @@
       "count": 2
     },
     {
-      "service": "weread",
-      "file": "weread.list",
-      "policy": "DIRECT",
-      "options": [
-        "extended-matching"
-      ],
-      "count": 1
-    },
-    {
       "service": "ireader",
       "file": "ireader.list",
-      "policy": "DIRECT",
-      "options": [
-        "extended-matching"
-      ],
-      "count": 2
-    },
-    {
-      "service": "government-services",
-      "file": "government-services.list",
       "policy": "DIRECT",
       "options": [
         "extended-matching"
@@ -337,7 +509,7 @@
       "options": [
         "extended-matching"
       ],
-      "count": 2
+      "count": 1
     },
     {
       "service": "apple-media",
@@ -385,8 +557,17 @@
       "count": 5
     },
     {
-      "service": "google",
-      "file": "google.list",
+      "service": "grok",
+      "file": "grok.list",
+      "policy": "AI",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 2
+    },
+    {
+      "service": "x-grok",
+      "file": "x-grok.list",
       "policy": "PROXY",
       "options": [
         "extended-matching"
@@ -400,7 +581,16 @@
       "options": [
         "extended-matching"
       ],
-      "count": 5
+      "count": 9
+    },
+    {
+      "service": "google",
+      "file": "google.list",
+      "policy": "PROXY",
+      "options": [
+        "extended-matching"
+      ],
+      "count": 6
     },
     {
       "service": "github",
@@ -414,7 +604,7 @@
     {
       "service": "huggingface",
       "file": "huggingface.list",
-      "policy": "PROXY",
+      "policy": "AI",
       "options": [
         "extended-matching"
       ],
@@ -423,7 +613,7 @@
     {
       "service": "ollama",
       "file": "ollama.list",
-      "policy": "PROXY",
+      "policy": "AI",
       "options": [
         "extended-matching"
       ],
@@ -432,11 +622,11 @@
     {
       "service": "notion",
       "file": "notion.list",
-      "policy": "PROXY",
+      "policy": "NOTION",
       "options": [
         "extended-matching"
       ],
-      "count": 5
+      "count": 7
     },
     {
       "service": "discord",
@@ -446,15 +636,6 @@
         "extended-matching"
       ],
       "count": 5
-    },
-    {
-      "service": "telegram",
-      "file": "telegram.list",
-      "policy": "PROXY",
-      "options": [
-        "extended-matching"
-      ],
-      "count": 2
     },
     {
       "service": "whatsapp",
@@ -518,13 +699,6 @@
         "extended-matching"
       ],
       "count": 2
-    },
-    {
-      "service": "ai-applications",
-      "file": "ai-applications.list",
-      "policy": "SCHOLAR",
-      "options": [],
-      "count": 6
     },
     {
       "service": "chrome-remote-desktop",

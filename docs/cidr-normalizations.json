@@ -1,0 +1,42 @@
+[
+  {
+    "file": "rules/games/valorant.yaml",
+    "before": "3.0.0.0/4",
+    "after": "0.0.0.0/4"
+  },
+  {
+    "file": "rules/games/valorant.yaml",
+    "before": "52.0.0.0/4",
+    "after": "48.0.0.0/4"
+  },
+  {
+    "file": "rules/stream/netflix.yaml",
+    "before": "52.71.40.0/16",
+    "after": "52.71.0.0/16"
+  },
+  {
+    "file": "rules/china/wechat.yaml",
+    "before": "43.129.255.38/18",
+    "after": "43.129.192.0/18"
+  },
+  {
+    "file": "rules/china/wechat.yaml",
+    "before": "129.206.106.198/16",
+    "after": "129.206.0.0/16"
+  },
+  {
+    "file": "rules/china/wechat.yaml",
+    "before": "129.226.106.198/20",
+    "after": "129.226.96.0/20"
+  },
+  {
+    "file": "rules/china/wechat.yaml",
+    "before": "120.232.51.42/16",
+    "after": "120.232.0.0/16"
+  },
+  {
+    "file": "rules/china/wechat.yaml",
+    "before": "202.108.22.5/18",
+    "after": "202.108.0.0/18"
+  }
+]

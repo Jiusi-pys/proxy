@@ -1,3 +1,4 @@
 # Service: qwen-international
 # Policy/options and ordering are defined by the parent profile.
 DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN-SUFFIX,qwen.ai

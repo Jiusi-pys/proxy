@@ -1,0 +1,10 @@
+# Generated from surge/services/macbook/ai-applications.list
+PROCESS-PATH-REGEX,^/Applications/ChatGPT\.app/.*$
+PROCESS-NAME,SkyComputerUseService
+PROCESS-NAME,codex
+PROCESS-NAME,Claude
+PROCESS-NAME,Claude Helper
+PROCESS-NAME,Cursor Helper
+PROCESS-PATH-REGEX,^/Applications/Codex\.app/.*$
+PROCESS-PATH-REGEX,^/Applications/Claude\.app/.*$
+PROCESS-NAME,claude

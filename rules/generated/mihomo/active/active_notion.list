@@ -1,0 +1,8 @@
+# Generated from surge/services/macbook/notion.list
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notionusercontent.com
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notion.new
+IP-CIDR,208.103.161.0/24,no-resolve

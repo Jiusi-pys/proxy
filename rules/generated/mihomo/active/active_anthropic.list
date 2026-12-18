@@ -1,0 +1,12 @@
+# Generated from surge/services/macbook/anthropic.list
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,registry.npmjs.org
+DOMAIN,formulae.brew.sh
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN-WILDCARD,*-review.googlesource.com

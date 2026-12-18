@@ -1,0 +1,15 @@
+# Service: instagram
+# Instagram sites, media and short links; https://github.com/v2fly/domain-list-community/blob/master/data/instagram
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,igsonar.com
+DOMAIN-SUFFIX,igtv.com
+# The Instagram homepage uses Facebook's web and chat hosts. Facebook Login uses the shared Graph API.
+# https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/
+DOMAIN,www.facebook.com
+DOMAIN,edge-chat.facebook.com
+DOMAIN,graph.facebook.com
+USER-AGENT,Instagram*

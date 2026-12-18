@@ -1,0 +1,6 @@
+# Generated from surge/services/macbook/ai-platforms.list
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot.microsoft.com

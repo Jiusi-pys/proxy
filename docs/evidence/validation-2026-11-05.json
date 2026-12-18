@@ -1,0 +1,168 @@
+{
+  "static": {
+    "status": "passed",
+    "generated_files": 75,
+    "source_sets": 24,
+    "explicit_exclusions": 26
+  },
+  "mihomo-version": {
+    "exit_code": 0,
+    "output": "Mihomo Meta v1.19.33 darwin arm64 with go1.26.10 Wed Oct 21 16:44:27 UTC 2026\nUse tags: with_gvisor\n"
+  },
+  "mihomo-native-profile": {
+    "exit_code": 0,
+    "output": "time=\"2026-11-05T14:39:33.041614000-05:00\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-11-05T14:39:33.041744000-05:00\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-11-05T14:39:33.041749000-05:00\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-11-05T14:39:33.042374000-05:00\" level=info msg=\"Initial configuration complete, total time: 0ms\"\nconfiguration file <temporary-directory>/config.yaml test is successful\n"
+  },
+  "mihomo-all-rules": {
+    "exit_code": 0,
+    "output": "time=\"2026-11-05T14:39:34.681216000-05:00\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-11-05T14:39:34.681381000-05:00\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-11-05T14:39:34.681387000-05:00\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-11-05T14:39:34.701451000-05:00\" level=info msg=\"Can't find ASN.mmdb, start download\"\ntime=\"2026-11-05T14:39:37.776765000-05:00\" level=info msg=\"Download ASN.mmdb finish\"\ntime=\"2026-11-05T14:39:37.778338000-05:00\" level=info msg=\"Initial configuration complete, total time: 3097ms\"\nconfiguration file <temporary-directory>/all-rules.yaml test is successful\n"
+  },
+  "mihomo-conversion-base": {
+    "exit_code": 0,
+    "output": "time=\"2026-11-05T14:39:37.815387000-05:00\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-11-05T14:39:37.815649000-05:00\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-11-05T14:39:37.815657000-05:00\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-11-05T14:39:37.816059000-05:00\" level=info msg=\"Load GeoSite rule: cn\"\ntime=\"2026-11-05T14:39:37.890596000-05:00\" level=info msg=\"Load GeoSite rule: gfw\"\ntime=\"2026-11-05T14:39:37.896200000-05:00\" level=info msg=\"Finished initial GeoSite rule gfw => dns.nameserver-policy, records: 6120\"\ntime=\"2026-11-05T14:39:37.896458000-05:00\" level=info msg=\"Initial configuration complete, total time: 81ms\"\nconfiguration file <temporary-directory>/base.yaml test is successful\n"
+  },
+  "mihomo-runtime": {
+    "status": "passed",
+    "provider_counts": {
+      "ad_ad": 107594,
+      "ad_ad2": 126,
+      "china_bilibili": 37,
+      "china_direct": 13,
+      "china_wechat": 18,
+      "games_nintendo": 15,
+      "games_sony": 5,
+      "games_steam": 18,
+      "games_valorant": 578,
+      "games_xbox": 8,
+      "global_github": 6,
+      "global_tiktok": 14,
+      "global_twitch": 7,
+      "global_youtube": 11,
+      "scholar_ai": 51,
+      "scholar_ai_apple": 69,
+      "scholar_google": 720,
+      "scholar_surge_ai": 51,
+      "social_discord": 6,
+      "social_telegram": 42,
+      "social_whatsapp": 17,
+      "stream_disney": 173,
+      "stream_hbomax": 19,
+      "stream_netflix": 87
+    },
+    "routing_cases": [
+      {
+        "host": "api.openai.com",
+        "expected_policy": "SCHOLAR",
+        "log": "time=\"2026-11-05T14:39:38.040359000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56479 --> api.openai.com:80 match RuleSet(scholar_ai) using SCHOLAR[local-test]\""
+      },
+      {
+        "host": "github.com",
+        "expected_policy": "PROXY",
+        "log": "time=\"2026-11-05T14:39:38.043153000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56481 --> github.com:80 match RuleSet(global_github) using PROXY[local-test]\""
+      },
+      {
+        "host": "netflix.com",
+        "expected_policy": "NETFLIX",
+        "log": "time=\"2026-11-05T14:39:38.045048000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56483 --> netflix.com:80 match RuleSet(stream_netflix) using NETFLIX[local-test]\""
+      },
+      {
+        "host": "disneyplus.com",
+        "expected_policy": "DISNEY",
+        "log": "time=\"2026-11-05T14:39:38.047414000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56485 --> disneyplus.com:80 match RuleSet(stream_disney) using DISNEY[local-test]\""
+      },
+      {
+        "host": "hbomax.com",
+        "expected_policy": "HBOMAX",
+        "log": "time=\"2026-11-05T14:39:38.050082000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56487 --> hbomax.com:80 match RuleSet(stream_hbomax) using HBOMAX[local-test]\""
+      },
+      {
+        "host": "tiktok.com",
+        "expected_policy": "SCHOLAR",
+        "log": "time=\"2026-11-05T14:39:38.052498000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56489 --> tiktok.com:80 match RuleSet(global_tiktok) using SCHOLAR[local-test]\""
+      },
+      {
+        "host": "not-a-service.invalid",
+        "expected_policy": "MATCH",
+        "log": "time=\"2026-11-05T14:39:38.054494000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56491 --> not-a-service.invalid:80 match Match using MATCH[local-test]\""
+      },
+      {
+        "host": "notify6.com",
+        "expected_policy": "REJECT",
+        "log": "time=\"2026-11-05T14:39:38.054880000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56493 --> notify6.com:80 match RuleSet(ad_ad) using REJECT\""
+      },
+      {
+        "host": "sub.notify6.com",
+        "expected_policy": "REJECT",
+        "log": "time=\"2026-11-05T14:39:38.055183000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56494 --> sub.notify6.com:80 match RuleSet(ad_ad) using REJECT\""
+      },
+      {
+        "host": "say.ac",
+        "expected_policy": "REJECT",
+        "log": "time=\"2026-11-05T14:39:38.055359000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56495 --> say.ac:80 match RuleSet(ad_ad) using REJECT\""
+      },
+      {
+        "host": "sub.say.ac",
+        "expected_policy": "REJECT",
+        "log": "time=\"2026-11-05T14:39:38.055540000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56496 --> sub.say.ac:80 match RuleSet(ad_ad) using REJECT\""
+      },
+      {
+        "host": "bilibili.com",
+        "expected_policy": "DIRECT",
+        "log": "time=\"2026-11-05T14:39:38.057371000-05:00\" level=info msg=\"[TCP] 127.0.0.1:56497 --> bilibili.com:56474 match RuleSet(china_bilibili) using DIRECT\""
+      }
+    ],
+    "isolation": "loopback proxy/API; no TUN, system proxy, external destination or MITM enabled"
+  },
+  "surge-profile": {
+    "exit_code": 0,
+    "output": "OK\n"
+  },
+  "surge-all-rules": {
+    "exit_code": 0,
+    "output": "OK\n"
+  },
+  "surge-ios-profile": {
+    "exit_code": 0,
+    "output": "OK\n"
+  },
+  "surge-ios-all-rules": {
+    "exit_code": 0,
+    "output": "OK\n"
+  },
+  "converter": {
+    "converted-mihomo": {
+      "exit_code": 0,
+      "output": "time=\"2026-11-05T14:39:17.582953000-05:00\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-11-05T14:39:17.584420000-05:00\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-11-05T14:39:17.584432000-05:00\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-11-05T14:39:17.606722000-05:00\" level=info msg=\"Load GeoSite rule: cn\"\ntime=\"2026-11-05T14:39:17.670981000-05:00\" level=info msg=\"Load GeoSite rule: gfw\"\ntime=\"2026-11-05T14:39:17.677730000-05:00\" level=info msg=\"Finished initial GeoSite rule gfw => dns.nameserver-policy, records: 6120\"\ntime=\"2026-11-05T14:39:17.677974000-05:00\" level=info msg=\"Initial configuration complete, total time: 94ms\"\nconfiguration file <temporary-directory>/converted.yaml test is successful\n"
+    },
+    "converter": {
+      "status": "passed",
+      "rule_count": 108877,
+      "order_and_content": "exact match",
+      "synthetic_node_in_all_groups": true,
+      "version": "v0.9.0"
+    }
+  },
+  "tool_downloads": [
+    {
+      "version": "v1.19.33",
+      "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.33/mihomo-darwin-arm64-v1.19.33.gz",
+      "archive_digest": "sha256:060b64b0f2c9a310831db0fe4adb2878de67bfa606c311813c1f13966aa504b6",
+      "github_digest": "sha256:060b64b0f2c9a310831db0fe4adb2878de67bfa606c311813c1f13966aa504b6"
+    },
+    {
+      "version": "v0.9.0",
+      "url": "https://github.com/tindy2013/subconverter/releases/download/v0.9.0/subconverter_darwinarm.tar.gz",
+      "archive_sha256": "e5414a0051dd1ca0a8e26f7b27600c1f72fd05f6db14e5b3d6751c2dc156c1db"
+    }
+  ],
+  "surge_version": {
+    "version": "6.9.1",
+    "build": "12290",
+    "platform": "macOS arm64"
+  },
+  "date": "2026-11-05",
+  "regression_tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 7
+  }
+}

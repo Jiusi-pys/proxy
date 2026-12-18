@@ -1,4 +1,15 @@
 # Service: anthropic
 # Policy/options and ordering are defined by the parent profile.
+# Exact shared hosts cover Claude Code package installation, updates and telemetry.
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,registry.npmjs.org
+DOMAIN,formulae.brew.sh
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+# Claude Code Gerrit lookup: https://code.claude.com/docs/en/network-config
+DOMAIN-WILDCARD,*-review.googlesource.com
